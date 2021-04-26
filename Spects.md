@@ -6,7 +6,7 @@
 * Creación del popup de Favorites con opciones estáticas. (2 horas) 
 * Creación del popup de Apps con opciones estáticas. (2 horas)
 * Creación del Option panel con tabs (Background, Favorites, Settings). (2 horas)
-* Mostrar la hora y día en la pantalla. (1 hora)
+* Mostrar la hora y día en la pantalla (actualizar hora automáticamente sin necesidad de recargar la página). (2 hora)
 * Hacer que se pueda cambiar el formato de la hora al hacerle click (de 20:00 a 08:00pm). (1 hora)
 * Creación de un footer con opciones estáticas. (3 horas)
 
