@@ -27,18 +27,26 @@
 ## Option Panel (Favorites)
 * Creación de una opción estática para aplicar CSS y maquetación (Desplegable). (2 horas)
 * Creación de un botón para crear nuevos grupos de favoritos, botón para editar el nombre del grupo (sin funcionalidad). (1 hora)
+* Hacer que los grupos de favoritos se reflejen en el popup de favorite mostrando los grupos, cuando haya algún cambio se tendrá que ver reflejado de forma inmediata en el popup. (2 horas)
+* Mostrar los nombres de los enlaces asignados al grupo en forma de etiqueta. (2 horas)
+* Hacer que los elementos de cada grupo se reflejen en el popup de favorite detectando y mostrando solo los que estén habilitados. (2 horas)
+* Hacer que los elementos de cada grupo se reflejen en el footer detectando y mostrando solo los que estén habilitados y con el switch de inFooter habilitado. (3 horas)
 
 
 ### Option Panel (Favorites) -> Modal del Grupo
 * Diseño del Modal para la creación de nuevos grupo de favoritos. (2 horas)
 * Cuando el usuario le de al botón de añadir nuevo grupo se mostrará el Modal y al guardar (en el localStorage) se implementará en los grupos, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (3 horas)
-* Cuando el usuario le de al botón de editar grupo se mostrará el Modal con las opciones del grupo y al guardar (en el localStorage) se implementarán los cambios al grupo, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (3 horas)
-* Hacer que los grupos de favoritos se reflejen en el popup de favorite mostrando los grupos, cuando se cambie algo se tendrá que ver reflejado de forma inmediata. (2 horas)
-* Mostrar los nombres de los enlaces asignados al grupo en forma de etiqueta
+* Cuando el usuario le de al botón de editar grupo se mostrará el Modal con las opciones del grupo y al guardar (en el localStorage) se implementarán los cambios al grupo, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (1 horas)
+* Botón para eliminar el grupo, cuando se presione se mostrará un mensaje para borrarlo por completo (también se eliminaran los enlaces que hay dentro). (1 hora)
 
 
-
-
+### Option Panel (Favorites) -> Modal de los Elementos del Grupo
+* Diseño del Modal para la creación de nuevos elementos para el grupo de favoritos. (2 horas)
+* Cuando el usuario selecciona el botón de añadir un nuevo elemento se le abrirá el Modal: (2 + 4 horas)
+* * Podrá modificar los campos, no se podrán dejar los campos vacíos y los switches podrán ser alterados sin ningún problema. (2 hora)
+* * El usuario podrá subir una imagen para ponerla como icono del enlace, esta imagen será redimensionada a un tamaño de 64x64 y se guardará en el localStorage. (4 horas)
+* Cuando el usuario seleccione una etiqueta de un grupo se le mostrará el Modal con la información y la podrá modificar incluido el icono. (1 hora)
+* Botón para eliminar el elemento del grupo, cuando se presione se mostrará un mensaje para borrarlo por completo. (1 hora)
 
 
 
