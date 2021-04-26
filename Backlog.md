@@ -74,4 +74,12 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 
 
 # Testing
-
+* Test de la extensión en Windows > Chrome. (1 hora)
+* Test de la extensión en Windows > Edge. (1 hora)
+* Test de la extensión en Windows > Firefox. (1 hora)
+* Test de la extensión en Windows > Opera. (1 hora)
+* Test de la extensión en Linux > Chrome. (1 hora)
+* Test de la extensión en Linux > Firefox. (1 hora)
+* Test de la extensión en MacOS > Safari. (1 hora)
+* Test de la extensión en MacOS > Chrome. (1 hora)
+* Test de la extensión en MacOS > Firefox. (1 hora)
