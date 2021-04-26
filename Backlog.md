@@ -1,5 +1,8 @@
 134 Horas Totales (Falta contar Background Animation)
+
 Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
+
+
 ## General
 * Creación del proyecto en GitHub y en React.js, creación de la Licencia de GitHub y .gitignore. (1 hora)
 * Creación de FireBase para la subida del proyecto e instalación del todos los paquetes necesarios con NPM (SemanticUI, JQuery y otros). (2 horas)
