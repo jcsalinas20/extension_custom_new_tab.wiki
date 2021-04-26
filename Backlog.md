@@ -1,4 +1,3 @@
-# Spects
 Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 ## General
 * Creación del proyecto en GitHub y en React.js, creación de la Licencia de GitHub y .gitignore. (1 hora)
