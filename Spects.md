@@ -5,8 +5,9 @@
 * Creación del wireframes (bien detallados), ventana principal, footer, option panel(Background), option panel(Favorite), option panel(Settings), popup de favoritos y popup de apps. (6 horas)
 * Creación del popup de Favorites con opciones estáticas. (2 horas) 
 * Creación del popup de Apps con opciones estáticas. (2 horas)
-* Creación del Option panel con tabs(Background, Favorites, Settings). (2 horas)
+* Creación del Option panel con tabs (Background, Favorites, Settings). (2 horas)
 * Mostrar la hora y día en la pantalla. (1 hora)
+* Hacer que se pueda cambiar el formato de la hora al hacerle click (de 20:00 a 08:00pm). (1 hora)
 * Creación de un footer con opciones estáticas. (3 horas)
 
 
@@ -24,6 +25,22 @@
 
 
 ## Option Panel (Favorites)
+* Creación de una opción estática para aplicar CSS y maquetación (Desplegable). (2 horas)
+* Creación de un botón para crear nuevos grupos de favoritos, botón para editar el nombre del grupo (sin funcionalidad). (1 hora)
+
+
+### Option Panel (Favorites) -> Modal del Grupo
+* Diseño del Modal para la creación de nuevos grupo de favoritos. (2 horas)
+* Cuando el usuario le de al botón de añadir nuevo grupo se mostrará el Modal y al guardar (en el localStorage) se implementará en los grupos, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (3 horas)
+* Cuando el usuario le de al botón de editar grupo se mostrará el Modal con las opciones del grupo y al guardar (en el localStorage) se implementarán los cambios al grupo, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (3 horas)
+* Hacer que los grupos de favoritos se reflejen en el popup de favorite mostrando los grupos, cuando se cambie algo se tendrá que ver reflejado de forma inmediata. (2 horas)
+* Mostrar los nombres de los enlaces asignados al grupo en forma de etiqueta
+
+
+
+
+
+
 
 ## Option Panel (Settings)
 
