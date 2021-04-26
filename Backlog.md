@@ -4,13 +4,19 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Creación de FireBase para la subida del proyecto e instalación del todos los paquetes necesarios con NPM (SemanticUI, JQuery y otros). (2 horas)
 * Subida de proyecto a FireBase por si Google no acepta a tiempo la extensión. (1 hora)
 * Creación del wireframes (bien detallados), ventana principal, footer, option panel(Background), option panel(Favorite), option panel(Settings), popup de favoritos y popup de apps. (8 horas)
+* Creación del archivo 'manifest.json' para la subida a Google. (3 horas)
+
+
+
+
+## Home
 * Creación del popup de Favorites con opciones estáticas. (2 horas) 
 * Creación del popup de Apps con opciones estáticas. (2 horas)
 * Creación del Option panel con tabs (Background, Favorites, Settings). (4 horas)
 * Mostrar la hora y día en la pantalla (actualizar hora automáticamente sin necesidad de recargar la página). (2 hora)
 * Hacer que se pueda cambiar el formato de la hora al hacerle click (de 20:00 a 08:00pm). (1 hora)
 * Creación de un footer con opciones estáticas (Diseño). (3 horas)
-* Creación del archivo 'manifest.json' para la subida a Google. (3 horas)
+
 
 
 
@@ -23,6 +29,9 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * (Random image) Una vez se abre la ventana muestra una imagen aleatoria al usuario. (1 hora)
 * (Favorite image) Una vez se abre la ventana muestra una imagen aleatoria de las que tiene en favoritos. (2 hora)
 * (Selected image) Se le mostrará al usuario la última imagen seleccionada por el mismo. (1 hora)
+* Botón al final del listado de imágenes para subir una nueva imagen (Diseño). (1 hora)
+* Subir imagen con detección de tamaño del archivo, tipo de formato, una vez pasadas las comprobación pasará a redimensionarse y se guardará en el localStorage o en el IndexedDB. (8 horas)
+
 
 
 
@@ -52,24 +61,28 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 
 
 
+
 ## Option Panel (Settings)
 * Mostrar el listado de las opciones, introducir la configuración del usuario o la de por defecto y aplicarles diseño. (4 horas)
-* Opción de Background Animation.
-* Opción de Auto Hidden.
-* Opción de Mostrar Apps.
-* Opción de Cambiar el color del border, el fondo y la letra de Apps.
-* Opción de Mostrar Favorites.
-* Opción de Cambiar el color del border, el fondo y la letra de Favorites.
-* Opción de Mostrar Footer.
-* Opción de Poner un fondo en el footer, color del fondo y mostrar los nombres de los grupos y cambiar el color del texto.
-* Opción de Selección de idioma entre Ingles y Español.
-* Opción de Formato de Hora.
-* Opción de Formato de Fecha.
-* Opción de Importar.
-* Opción de Exportar.
-* Opción de Dark Mode.
-* Opción de Epilepsia.
-* Opción de Daltonicos.
+* Opción de Background Animation. (X horas)
+* Opción de Auto Hidden. (2 horas)
+* Opción de Mostrar Apps. (1 hora)
+* Opción de Cambiar el color del border, el fondo y la letra de Apps. (4 horas)
+* Opción de Mostrar Favorites. (1 hora)
+* Opción de Cambiar el color del border, el fondo y la letra de Favorites. (1 hora)
+* Opción de Mostrar Footer. (1 hora)
+* Opción de Poner un fondo en el footer, color del fondo y mostrar los nombres de los grupos y cambiar el color del texto. (3 horas)
+* Opción de Selección de idioma entre Ingles y Español. (5 horas)
+* Opción de Formato de Hora. (1 hora)
+* Opción de Formato de Fecha. (1 hora)
+* Opción de Importar. (3 horas)
+* Opción de Exportar. (4 horas)
+* Opción de Modo oscuro. (2 horas)
+* Opción de Filtro de Epilepsia. (3 horas)
+* Opción de Filtro para daltonismo. (3 horas)
+* Opción de Donar (Support). (5 horas)
+
+
 
 
 # Testing
