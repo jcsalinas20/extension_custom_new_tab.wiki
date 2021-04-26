@@ -12,7 +12,7 @@
 
 ## Option Panel (Backgrounds)
 * En la pestaña de Background mostrar imágenes estáticas, aplicar CSS. (3 horas)
-* Poder seleccionar las imágenes y que al seleccionadas se muestren en el background cambiando la anterior. (2 horas)
+* Poder seleccionar las imágenes y que al seleccionadas se muestren en el background cambiando la anterior, mostrar al usuario cual es la seleccionada. (2 horas)
 * Guardar las URLs estáticas en el localStorage del PC. (1 hora)
 * Creación de un botón para aplicar que una foto esté en favoritos, también poder quitarla de favoritos en loaclStorge. (2 horas) 
 * Creación de 3 checkboxes (Random image, Favorite image, Selected image). (1 hora)
@@ -20,7 +20,10 @@
 * (Favorite image) Una vez se abre la ventana muestra una imagen aleatoria de las que tiene en favoritos. (1 hora)
 * (Selected image) Se le mostrará al usuario la última imagen seleccionada por el mismo. (1 hora)
 
+
+
 ## Option Panel (Favorites)
+
 ## Option Panel (Settings)
 
 
