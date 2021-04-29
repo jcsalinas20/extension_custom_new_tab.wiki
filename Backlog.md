@@ -20,6 +20,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Mostrar la hora y día en la pantalla (actualizar hora automáticamente sin necesidad de recargar la página). (2 hora)
 * Hacer que se pueda cambiar el formato de la hora al hacerle click (de 20:00 a 08:00pm). (1 hora)
 * Creación de un footer con opciones estáticas (Diseño). (3 horas)
+* Renderizar todas las imágenes Base64 que se vayan a internar al DOM a blob para tener un código HTML mas limpio. (3 horas)
 
 
 
@@ -64,7 +65,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * * El usuario podrá subir una imagen para ponerla como icono del enlace, esta imagen será redimensionada a un tamaño de 64x64 y se guardará en el localStorage. (4 horas)
 * Cuando el usuario seleccione una etiqueta de un grupo se le mostrará el Modal con la información y la podrá modificar incluido el icono. (1 hora)
 * Botón para eliminar el elemento del grupo, cuando se presione se mostrará un mensaje para borrarlo por completo. (1 hora)
-
+* Poder elegir el color del tag de un elemento de un grupo en el Modal de creación (Option Panel Favorite). (2 horas)
 
 
 
