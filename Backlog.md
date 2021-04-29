@@ -36,6 +36,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Botón al final del listado de imágenes para subir una nueva imagen (Diseño). (1 hora)
 * Subir imagen con detección de tamaño del archivo, tipo de formato, una vez pasadas las comprobación pasará a redimensionarse y se guardará en el localStorage o en el IndexedDB. (8 horas)
 * Botón para eliminar una imagen. (2 horas)
+* Comprobar si una imagen ya existe. (3 horas)
 
 
 
