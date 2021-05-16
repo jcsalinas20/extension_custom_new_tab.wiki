@@ -1,4 +1,4 @@
-134 Horas Totales (Falta contar Background Animation)
+134 Horas Totales (Son bastantes más)
 
 Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 
@@ -9,13 +9,18 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Subida de proyecto a FireBase por si Google no acepta a tiempo la extensión. (1 hora)
 * Creación del wireframes (bien detallados), ventana principal, footer, option panel(Background), option panel(Favorite), option panel(Settings), popup de favoritos y popup de apps. (8 horas)
 * Creación del archivo 'manifest.json' para la subida a Google. (3 horas)
+![Home](http://imgfz.com/i/UxqloM3.png)
 
 
 
 
 ## Home
 * Creación del popup de Favorites con opciones estáticas. (2 horas) 
+
+![Fav Popup](http://imgfz.com/i/oLBl2q3.png)
 * Creación del popup de Apps con opciones estáticas. (2 horas)
+
+![Apps Popup](http://imgfz.com/i/AhjUVKl.png)
 * Creación del Option panel con tabs (Background, Favorites, Settings). (4 horas)
 * Mostrar la hora y día en la pantalla (actualizar hora automáticamente sin necesidad de recargar la página). (2 hora)
 * Hacer que se pueda cambiar el formato de la hora al hacerle click (de 20:00 a 08:00pm). (1 hora)
@@ -39,6 +44,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Botón para eliminar una imagen. (2 horas)
 * Comprobar si una imagen ya existe. (3 horas)
 
+![options back](http://imgfz.com/i/Af4wrla.png)
 
 
 
@@ -49,6 +55,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Mostrar los nombres de los enlaces asignados al grupo en forma de etiqueta. (2 horas)
 * Hacer que los elementos de cada grupo se reflejen en el popup de favorite detectando y mostrando solo los que estén habilitados. (2 horas)
 * Hacer que los elementos de cada grupo se reflejen en el footer detectando y mostrando solo los que estén habilitados y con el switch de inFooter habilitado. (3 horas)
+![options fav](http://imgfz.com/i/XLuIrel.png)
 
 
 ### Option Panel (Favorites) -> Modal del Grupo
@@ -56,6 +63,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Cuando el usuario le de al botón de añadir nuevo grupo se mostrará el Modal y al guardar (en el localStorage) se implementará en los grupos, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (3 horas)
 * Cuando el usuario le de al botón de editar grupo se mostrará el Modal con las opciones del grupo y al guardar (en el localStorage) se implementarán los cambios al grupo, crear comprobaciones si el nombre del grupo ya existe o si está vacio. (1 horas)
 * Botón para eliminar el grupo, cuando se presione se mostrará un mensaje para borrarlo por completo (también se eliminaran los enlaces que hay dentro). (1 hora)
+![modal group](http://imgfz.com/i/oFfL0D6.png)
 
 
 ### Option Panel (Favorites) -> Modal de los Elementos del Grupo
@@ -66,6 +74,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * Cuando el usuario seleccione una etiqueta de un grupo se le mostrará el Modal con la información y la podrá modificar incluido el icono. (1 hora)
 * Botón para eliminar el elemento del grupo, cuando se presione se mostrará un mensaje para borrarlo por completo. (1 hora)
 * Poder elegir el color del tag de un elemento de un grupo en el Modal de creación (Option Panel Favorite). (2 horas)
+![modal item](http://imgfz.com/i/Q1JUDkg.png)
 
 
 
@@ -88,6 +97,7 @@ Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 * (**Switch**) Opción de Filtro de Epilepsia: Habilitar o deshabilitar el filtro. (3 horas)
 * (**Desplegable**) Opción de Filtro para daltonismo: Desplegable con diferentes tipos de daltonismo. (3 horas)
 * (**Botón**) Opción de Donar (Support): Hacer una pasarela de pago con PayPal para poder donar. (5 horas)
+![options sett](http://imgfz.com/i/3bXNZfI.png)
 
 
 
