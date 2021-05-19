@@ -1,5 +1,3 @@
-134 Horas Totales (Son bastantes más)
-
 Todas las horas ya tienen en cuenta un mínimo de responsive para Tablet
 
 
